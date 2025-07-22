@@ -21,14 +21,14 @@
 > Step by step. No skipping. No quitting.
 ```ymal
 📅 2025/06/04 → 2025/07/03 : Network+ by Professor Messer ✅
-📅 2025/07/04 → 2025/08/18 : CCNA by Jeremy’s IT Lab 🔄
-📅 2025/08/19 → 2025/09/12 : MikroTik (MTCNA) by The Network Berg
-📅 2025/09/13 → 2025/10/12 : MCSE by ITProTV
+📅 2025/07/04 → 2025/08/18 : CCNA by Jeremy’s IT Lab ✅
+📅 2025/08/19 → 2025/09/12 : MikroTik (MTCNA) by The Network Berg 🔄
+📅 2025/09/13 → 2025/10/12 : MCSE by ITProTV 
 📅 2025/10/13 → 2025/11/12 : VMware VCP by David Davis
 📅 2025/11/13 → 2025/12/22 : CCNP by David Bombal
 ```
-📌 **Currently studying:** CCNA  
-✅ Completed: Network+ (2025/06/24)
+📌 **Currently studying :** MikroTik (MTCNA) 
+<p> ✅ Completed : Network+,CCNA </p>
 
 ---
 ## 🔗 Let's Connect
