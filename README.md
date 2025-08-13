@@ -1,6 +1,11 @@
 <h1 align="center">Hey 👋 I'm HeidarAli Tahouniyan</h1>
 
-<h3 align="center">🚀 Software Engineering Student | Network Enthusiast | Aspiring Cybersecurity Pro</h3>
+---
+<p align="center">
+  <img alt="Typing Badge"
+       src="https://img.shields.io/badge/-Software%20Engineering%20Student%20%7C%20Network%20Enthusiast%20%7C%20Aspiring%20Cybersecurity%20Pro-blue"
+       style="filter: blur(0.5px); animation: blur-in-out 3s linear infinite;" />
+</p>
 
 🌍 Based in **Mashhad, Iran**  
 🎓 Studying at **Sadjad University of Technology**  
