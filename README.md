@@ -64,7 +64,7 @@
   <img src="https://img.shields.io/badge/CompTIA_Network+-Completed-003087?style=for-the-badge&logo=comptia&logoColor=white" alt="Network+ Completed" height="50"/>
   
   <!-- MikroTik MTCNA -->
-  <img src="https://img.shields.io/badge/MTCNA-Completed-EA5C00?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MTCNA Completed" height="50"/>
+  <img src="https://img.shields.io/badge/MTCNA-Completed-EA5C00?style=for-the-badge&logo=mikrotik&logoColor=white" alt=" MTCNA in progress... " height="50"/>
   
   <!-- Cisco CCNA -->
   <img src="https://img.shields.io/badge/CCNA_200--301-Completed-052c65?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNA Completed" height="50"/>
@@ -77,10 +77,6 @@
 <br>
 
 <!-- آمار گیت‌هاب (اختیاری) -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HeidarAli83h&layout=compact&theme=tokyonight&border_radius=10&hide=html,css,javascript" alt="Top Languages" height="165"/>
-  <img src="https://streak-stats.demolab.com?user=HeidarAli83h&theme=tokyonight&border_radius=10" alt="GitHub Streak" height="165"/>
-</p>
 
 ---
 
