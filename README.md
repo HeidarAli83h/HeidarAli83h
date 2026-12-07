@@ -1,18 +1,10 @@
+# Hey 👋 I'm HeidarAli Tahouniyan
 
+![Software Engineering Student](https://img.shields.io/badge/Software%20Engineering%20Student-Networking%20%7C%20Monitoring%20%7C%20Cybersecurity-blue?style=for-the-badge)
 
-\<h1 align="center">Hey 👋 I'm HeidarAli Tahouniyan\</h1>
+🌍 Mashhad, Iran · 🎓 Sadjad University of Technology
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Software%20Engineering%20Student-Networking%20%7C%20Monitoring%20%7C%20Cybersecurity-blue?style=for-the-badge](https://img.shields.io/badge/Software%20Engineering%20Student-Networking%20%7C%20Monitoring%20%7C%20Cybersecurity-blue?style=for-the-badge)" />
-\</p>
-
-\<p align="center">
-&#x20; 🌍 Mashhad, Iran · 🎓 Sadjad University of Technology
-\</p>
-
-\<p align="center">
-&#x20; Passionate about Networking, IT Infrastructure, Monitoring & Observability, and Cybersecurity.
-\</p>
+Passionate about Networking, IT Infrastructure, Monitoring & Observability, and Cybersecurity.
 
 ---
 
@@ -93,7 +85,7 @@ I'm interested in understanding how networks, servers, and applications work tog
 
 Currently expanding my knowledge of Monitoring & Observability through the Senator Monitor 4 program.
 
-Topics covered in the learning path include:
+Topics in my learning path include:
 
 - Monitoring & Observability Fundamentals
 - Metrics, Logs & Traces
@@ -155,34 +147,27 @@ Future Learning:
 
 ## 📚 Skills & Certifications
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/CompTIA%20Network%2B-Completed-003087?style=for-the-badge&logo=comptia&logoColor=white](https://img.shields.io/badge/CompTIA%20Network%2B-Completed-003087?style=for-the-badge\&logo=comptia\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CCNA-Completed-052C65?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/CCNA-Completed-052C65?style=for-the-badge\&logo=cisco\&logoColor=white)" /> \</p>
+![Network+](https://img.shields.io/badge/CompTIA%20Network%2B-Completed-003087?style=for-the-badge&logo=comptia&logoColor=white)
+![CCNA](https://img.shields.io/badge/CCNA-Completed-052C65?style=for-the-badge&logo=cisco&logoColor=white)
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Monitoring%20%26%20Observability-Learning-0B7285?style=for-the-badge](https://img.shields.io/badge/Monitoring%20%26%20Observability-Learning-0B7285?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Linux-Learning-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-Learning-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/MikroTik-Learning-EA5C00?style=for-the-badge&logo=mikrotik&logoColor=white](https://img.shields.io/badge/MikroTik-Learning-EA5C00?style=for-the-badge\&logo=mikrotik\&logoColor=white)" /> \</p>
+![Monitoring](https://img.shields.io/badge/Monitoring%20%26%20Observability-Learning-0B7285?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-Learning-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![MikroTik](https://img.shields.io/badge/MikroTik-Learning-EA5C00?style=for-the-badge&logo=mikrotik&logoColor=white)
 
 ---
 
 ## 🔗 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/HeidarAli83h](https://github.com/HeidarAli83h)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://t.me/blazefx_h](https://t.me/blazefx_h)">
-&#x20;   \<img src="[https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge\&logo=telegram\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:heidar.ali8313\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://instagram.com/blazefx.h](https://instagram.com/blazefx.h)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HeidarAli83h)
+[![Telegram](https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/blazefx_h)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:heidar.ali8313@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/blazefx.h)
 
 ---
 
 ## 💬 Quote
 
-> "Consistency beats intensity.
+> "Consistency beats intensity.  
 > Keep showing up — even on the days you don't feel like it."
 >
 > — You, building your future
@@ -193,6 +178,4 @@ Future Learning:
 
 This profile README is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)" />
-\</p>
+![CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)
