@@ -4,7 +4,7 @@
 
 🌍 Mashhad, Iran · 🎓 Sadjad University of Technology
 
-Passionate about Networking, IT Infrastructure, Monitoring & Observability, and Cybersecurity.
+Passionate about Networking, IT Infrastructure, Monitoring & Observability,.
 
 ---
 
