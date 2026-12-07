@@ -1,119 +1,198 @@
-<h1 align="center">Hey 👋 I'm HeidarAli Tahouniyan</h1>
+
+
+\<h1 align="center">Hey 👋 I'm HeidarAli Tahouniyan\</h1>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Software%20Engineering%20Student-Networking%20%7C%20Monitoring%20%7C%20Cybersecurity-blue?style=for-the-badge](https://img.shields.io/badge/Software%20Engineering%20Student-Networking%20%7C%20Monitoring%20%7C%20Cybersecurity-blue?style=for-the-badge)" />
+\</p>
+
+\<p align="center">
+&#x20; 🌍 Mashhad, Iran · 🎓 Sadjad University of Technology
+\</p>
+
+\<p align="center">
+&#x20; Passionate about Networking, IT Infrastructure, Monitoring & Observability, and Cybersecurity.
+\</p>
 
 ---
-<p align="center">
-  <img alt="Typing Badge"
-       src="https://img.shields.io/badge/-Software%20Engineering%20Student%20%7C%20Network%20Enthusiast%20%7C%20Aspiring%20Cybersecurity%20Pro-blue"
-       style="filter: blur(0.5px); animation: blur-in-out 3s linear infinite;" />
-</p>
 
-🌍 Based in **Mashhad, Iran**  
-🎓 Studying at **Sadjad University of Technology**  
-🎯 Focused on: **CCNA / CCNP , Network Automation , Python**  
-🧠 Passionate about learning & building real-world projects
+## 👨‍💻 About Me
+
+I'm a Software Engineering student with a strong interest in Computer Networking, IT Infrastructure, and Cybersecurity.
+
+My learning journey focuses on building a solid foundation in networking while expanding my knowledge of Linux, infrastructure monitoring, and observability.
+
+I'm interested in understanding how networks, servers, and applications work together, and how monitoring tools help maintain their performance and availability.
+
+**Currently focusing on:**
+
+- Networking & Network Administration
+- Linux Fundamentals
+- Monitoring & Observability
+- Infrastructure Monitoring
+- Python & Network Automation
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 Tech Stack & Technologies
 
-**Networking:** Cisco (Packet Tracer, EVE-NG ),  
-**Front-End:** HTML, CSS, JS, Bootstrap, WordPress  
-**Tools:** Cisco packets tracer, GitHub, VS Code , Jet Brian Kotlin 
+### 🌐 Networking
+
+- Cisco Networking
+- Routing & Switching
+- VLANs & Trunking
+- Static & Dynamic Routing
+- OSPF
+- DHCP, NAT & ACL
+- MikroTik Fundamentals
+
+### 📊 Monitoring & Observability
+
+- Monitoring Fundamentals
+- Metrics, Logs & Traces
+- Prometheus
+- Grafana
+- PromQL
+- Telegraf
+- OpenTelemetry
+- OpenTelemetry Collector
+- Distributed Tracing
+- SigNoz
+- OpenSearch
+
+### 🐧 Linux & System Administration
+
+- Linux Fundamentals
+- Linux Command Line
+- System Resource Monitoring
+- Process & Disk Monitoring
+- Bash Scripting
+
+### 💻 Programming & Development
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+- WordPress
+
+### 🛠️ Tools
+
+- Cisco Packet Tracer
+- EVE-NG
+- Wireshark
+- Git & GitHub
+- Visual Studio Code
+
+---
+
+## 🎯 Current Learning Focus
+
+**Senator Monitor 4 — Part College**
+
+Currently expanding my knowledge of Monitoring & Observability through the Senator Monitor 4 program.
+
+Topics covered in the learning path include:
+
+- Monitoring & Observability Fundamentals
+- Metrics, Logs & Traces
+- Linux & Telegraf
+- Prometheus & PromQL
+- Grafana Dashboards & Alerting
+- Log Collection & Analysis
+- Fluentd, Fluent Bit & NXLog
+- OpenSearch & Query DSL
+- OpenTelemetry & Distributed Tracing
+- SigNoz & ClickHouse
 
 ---
 
 ## 🗺️ My Learning Roadmap
+
 > Step by step. No skipping. No quitting.
-```ymal
-📅 2025/06/04 → 2025/07/03 : Network+ by Professor Messer ✅
-📅 2025/07/04 → 2025/08/18 : CCNA by Jeremy’s IT Lab ✅
-📅 2025/08/19 → 2025/09/12 : MikroTik (MTCNA) by The Network Berg 🔄
-📅 2025/09/13 → 2025/10/12 : MCSE by ITProTV 
-📅 2025/10/13 → 2025/11/12 : VMware VCP by David Davis
-📅 2025/11/13 → 2025/12/22 : CCNP by David Bombal
+
+```yaml
+Networking:
+  Network+:
+    status: Completed
+    resource: Professor Messer
+
+  CCNA:
+    status: Completed
+    resource: Jeremy's IT Lab
+
+  MikroTik:
+    status: Learning
+
+Monitoring & Observability:
+  Senator Monitor 4:
+    status: Learning
+    organization: Part College
+
+  Linux & Telegraf:
+    status: Learning
+
+  Prometheus & Grafana:
+    status: Learning
+
+  Logging & OpenSearch:
+    status: Learning
+
+  OpenTelemetry & Distributed Tracing:
+    status: Learning
+
+Future Learning:
+  - CCNP
+  - VMware VCP
+  - AWS Cloud
+  - Network Automation
+  - DevNet
+  - Cybersecurity
 ```
-📌 **Currently studying :** MikroTik (MTCNA) 
-<p> ✅ Completed : Network+,CCNA </p>
 
 ---
+
+## 📚 Skills & Certifications
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/CompTIA%20Network%2B-Completed-003087?style=for-the-badge&logo=comptia&logoColor=white](https://img.shields.io/badge/CompTIA%20Network%2B-Completed-003087?style=for-the-badge\&logo=comptia\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CCNA-Completed-052C65?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/CCNA-Completed-052C65?style=for-the-badge\&logo=cisco\&logoColor=white)" /> \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Monitoring%20%26%20Observability-Learning-0B7285?style=for-the-badge](https://img.shields.io/badge/Monitoring%20%26%20Observability-Learning-0B7285?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Linux-Learning-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-Learning-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/MikroTik-Learning-EA5C00?style=for-the-badge&logo=mikrotik&logoColor=white](https://img.shields.io/badge/MikroTik-Learning-EA5C00?style=for-the-badge\&logo=mikrotik\&logoColor=white)" /> \</p>
+
+---
+
 ## 🔗 Let's Connect
 
-<p align="center">
-  <a href="https://github.com/HeidarAli83h">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://t.me/blazefx_h">
-    <img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-  <a href="mailto:heidar.ali8313@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/blazefx.h">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
-
-
----
-
-## 📊 Skills & Certifications
-
-<p align="center">
-
-  <!-- CompTIA Network+ -->
-  <img src="https://img.shields.io/badge/CompTIA_Network+-Completed-003087?style=for-the-badge&logo=comptia&logoColor=white" alt="Network+ Completed" height="50"/>
-  
-  <!-- MikroTik MTCNA -->
-  <img src="https://img.shields.io/badge/MTCNA-Completed-EA5C00?style=for-the-badge&logo=mikrotik&logoColor=white" alt=" MTCNA in progress... " height="50"/>
-  
-  <!-- Cisco CCNA -->
-  <img src="https://img.shields.io/badge/CCNA_200--301-Completed-052c65?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNA Completed" height="50"/>
-  
-  <!-- Python -->
-  <img src="https://img.shields.io/badge/Python-Completed-3776AB?style=for-the-badge&logo=python&logoColor=yellow" alt="Python Completed" height="50"/>
-
-</p>
-
-<br>
-
-<!-- آمار گیت‌هاب (اختیاری) -->
+\<p align="center">
+&#x20; \<a href="[https://github.com/HeidarAli83h](https://github.com/HeidarAli83h)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://t.me/blazefx_h](https://t.me/blazefx_h)">
+&#x20;   \<img src="[https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge\&logo=telegram\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:heidar.ali8313\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://instagram.com/blazefx.h](https://instagram.com/blazefx.h)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 💬 Quote
 
-> *“Consistency beats intensity.  
-> Keep showing up — even on the days you don't feel like it.”*  
-> — *You, building your future*
+> "Consistency beats intensity.
+> Keep showing up — even on the days you don't feel like it."
+>
+> — You, building your future
 
 ---
 
----
+## 📄 License
 
-<h2>📄 License</h2>
+This profile README is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
 
-<p align="center">
-  All content in this profile — including text, visuals, and structure — is licensed under the
-  <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">
-    Creative Commons Attribution 4.0 International (CC BY 4.0)
-  </a>.
-</p>
-
-<p align="center">
-  You are free to:
-</p>
-
-<ul align="center">
-  <li>✅ Share — copy and redistribute the material in any medium or format</li>
-  <li>🔄 Adapt — remix, transform, and build upon the material for any purpose, even commercially</li>
-</ul>
-
-<p align="center">
-  Under the following condition:<br/>
-  <strong>🧾 Attribution</strong> — Give proper credit by mentioning the author:
-  <a href="https://github.com/HeidarAli83h">@HeidarAli83h</a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg" alt="License: CC BY 4.0" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)" />
+\</p>
